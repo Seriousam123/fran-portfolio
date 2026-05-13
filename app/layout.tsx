@@ -24,9 +24,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
 
         <footer>
-          <a href="https://www.instagram.com/" target="_blank" className="footer-link">Instagram</a>
-          <a href="https://www.youtube.com/" target="_blank" className="footer-link">YouTube</a>
-          <a href="https://www.imdb.com/" target="_blank" className="footer-link">IMDb</a>
+          <a href="https://www.instagram.com/mistermyao/" target="_blank" className="footer-link">Instagram</a>
+          <a href="https://www.youtube.com/@tripdespider3016" target="_blank" className="footer-link">YouTube</a>
+          <a href="https://www.imdb.com/name/nm11271789/" target="_blank" className="footer-link">IMDb</a>
         </footer>
 
       </body>
